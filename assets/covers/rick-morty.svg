@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Rick and Morty">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b0764"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <text x="48" y="168" fill="#d8b4fe" font-family="Inter, Segoe UI, sans-serif" font-size="22" letter-spacing="4">NATIVE ANDROID</text>
+  <text x="48" y="228" fill="#f8fafc" font-family="Inter, Segoe UI, sans-serif" font-size="48" font-weight="700">Rick and Morty</text>
+</svg>

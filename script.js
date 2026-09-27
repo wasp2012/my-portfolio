@@ -419,7 +419,7 @@ async function loadDataWithData(data) {
   
   if (linkedinLink) {
     linkedinA.href = linkedinLink.url;
-    linkedinA.textContent = 'Youssef Wael';
+    linkedinA.textContent = data.personal_info.name;
   }
 
   // Social Links
@@ -553,15 +553,15 @@ function getSkillLevel(proficiency) {
 function categorizeSkills(skills) {
   const categories = {
     frontend: {
-      keywords: ['Flutter', 'Dart', 'UI', 'Widget', 'Responsive', 'Custom'],
+      keywords: ['Flutter', 'Dart', 'Kotlin', 'Painter', 'Method Channel', 'Isolate', 'Native Module'],
       skills: []
     },
     backend: {
-      keywords: ['Firebase', 'REST', 'API', 'SQLite', 'Hive', 'Database'],
+      keywords: ['Clean Architecture', 'MVVM', 'BLoC', 'Cubit', 'Riverpod', 'SOLID', 'Memory', 'Rendering', 'DevTools', 'State Management'],
       skills: []
     },
     tools: {
-      keywords: ['Bloc', 'Provider', 'Riverpod', 'Git', 'Architecture', 'MVVM', 'Clean', 'OOP', 'SOLID', 'Testing', 'Debug'],
+      keywords: ['Compose', 'Retrofit', 'Coroutine', 'Flow', 'Hilt', 'Dagger', 'Paging', 'Git', 'Fastlane', 'CI/CD', 'Agile', 'Scrum', 'Push'],
       skills: []
     }
   };

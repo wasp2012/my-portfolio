@@ -1,7 +1,7 @@
 {
   "personal_info": {
     "name": "Youssef Wael",
-    "title": "Senior Flutter Developer | Cross-Platform Mobile Applications",
+    "title": "Senior Mobile Developer | High-Performance Flutter",
     "profile_image": "assets/profile/profile.jpeg",
     "location": "Cairo, Egypt",
     "contact": {
@@ -15,14 +15,14 @@
       },
       {
         "platform": "LinkedIn",
-        "url": "https://linkedin.com/in/youssef-elmasry-a3078b192"
+        "url": "https://www.linkedin.com/in/youssef-elmasry-a3078b192/"
       }
     ],
     "cv_download": "assets/downloads/youssef_flutter_cv.pdf",
-    "about_me": "Senior Flutter Developer with 3+ years of experience designing and delivering high-performance, cross-platform mobile applications for e-commerce, education, real estate, POS, and HR sectors. Specialized in Flutter, Dart, Clean Architecture, and CI/CD pipelines. Proven ability to optimize app performance, deliver measurable business results — including reducing load times by up to 40% and cutting deployment cycles from days to hours. Published multiple apps on both Google Play and App Store."
+    "about_me": "Senior Mobile Developer with 5 years of professional experience building high-performance cross-platform Flutter applications. I specialize in Clean Architecture, performance profiling, and multi-tenant products. My work spans large-scale governmental HR systems, AI-integrated solutions, and production healthcare apps, with a focus on scalable, leak-free code. Arabic (native) and English (fluent)."
   },
-  "projects_num": "8",
-  "experience_num": "3",
+  "projects_num": "10",
+  "experience_num": "5",
   "customers_num": "12",
   "skills": {
     "soft_skills": [
@@ -37,35 +37,67 @@
       "Self-Learner"
     ],
     "technical_skills": [
-      "Flutter and Dart",
-      "Kotlin and Swift",
-      "RESTful APIs, Firebase, SQLite, and Hive",
-      "MVVM and Clean Architecture",
-      "State Management (Bloc, Riverpod, Provider)",
-      "OOP, SOLID Principles, and Design Patterns",
-      "Git, GitHub, GitLab, and CI/CD pipelines",
-      "Problem Solving and Debugging",
-      "Agile and Scrum Methodologies"
+      "Flutter",
+      "Dart",
+      "Native Android (Kotlin)",
+      "Custom Painters",
+      "Method Channels",
+      "Isolates",
+      "Native Modules",
+      "Clean Architecture",
+      "MVVM",
+      "BLoC / Cubit",
+      "Riverpod",
+      "SOLID Principles",
+      "Memory Leak Profiling",
+      "Rendering Optimization",
+      "DevTools",
+      "Jetpack Compose",
+      "Retrofit",
+      "Coroutines & Flow",
+      "Hilt / Dagger",
+      "Paging 3",
+      "Git & GitHub Actions",
+      "CI/CD (Fastlane)",
+      "Agile / Scrum",
+      "Push Notifications"
     ]
   },
   "education": [
     {
       "degree": "Bachelor’s Degree in Computer Science",
       "institution": "Modern Academy",
-      "date_range": "Sep 2018 - Jun 2022"
+      "date_range": "Sep 2018 – Jun 2022"
     }
   ],
   "experience": [
     {
       "title": "Senior Flutter Developer",
+      "company": "Remain Medical Group",
+      "location": "Cairo, Egypt",
+      "date_range": "May 2026 – Present",
+      "description_points": [
+        "Own and develop 4 production healthcare applications for patients, doctors, and hospital operations across medical, dermatology, home care, and self-service workflows.",
+        "Architect scalable Flutter apps with Clean Architecture and modular feature-based design so multiple products stay consistent and maintainable.",
+        "Build end-to-end healthcare flows including appointments, video consultations, medical history, laboratory and radiology services, checkups, payments, and digital service requests.",
+        "Built dermatology and aesthetic-care features: treatment sessions, service packages, skincare and haircare commerce, and online product purchasing.",
+        "Developed home healthcare workflows so patients can request and manage at-home lab tests, radiology, and doctor visits.",
+        "Implemented self-service for hospital visitors, reducing dependence on manual hospital processes.",
+        "Work with backend, product, and design from API integration and state management through production deployment and maintenance."
+      ]
+    },
+    {
+      "title": "Senior Mobile Developer",
       "company": "Impact Business Solution",
       "location": "Cairo, Egypt",
-      "date_range": "May 2024 – Present",
+      "date_range": "May 2024 – April 2026",
       "description_points": [
-        "Developed and maintained high-quality Flutter applications using clean architecture and modular design.",
-        "Led app store deployments and managed post-launch optimization and support.",
-        "Collaborated with cross-functional teams to deliver innovative, scalable mobile solutions integrating APIs and hardware.",
-        "Optimized app performance, reducing load times by up to 40%."
+        "Architected and delivered 10+ enterprise cross-platform applications with Clean Architecture, reducing feature time-to-market by 35%.",
+        "Engineered high-performance components using Isolates for heavy computation and Method Channels / native modules for deep Android and iOS integration.",
+        "Optimized rendering with Repaint Boundaries and fewer re-renders, holding a consistent 60 FPS experience.",
+        "Eliminated critical memory leaks by profiling applications with Dart DevTools.",
+        "Integrated AI-driven HR by connecting mobile clients to NLP engines, automating 70% of routine requests through an intelligent chatbot.",
+        "Automated CI/CD with Fastlane and GitHub Actions, reducing manual deployment time by 90%."
       ]
     },
     {
@@ -74,14 +106,236 @@
       "location": "Cairo, Egypt",
       "date_range": "Sep 2022 – May 2024",
       "description_points": [
-        "Developed and deployed Flutter applications for various government and enterprise clients.",
-        "Integrated third-party APIs, multilingual features, and complex state management solutions.",
-        "Enhanced application stability and performance through structured testing and code reviews.",
-        "Collaborated with UI/UX teams to deliver user-friendly and visually consistent interfaces."
+        "Developed the official CSC Kuwait app, the primary HR portal serving 100,000+ government employees across Kuwait.",
+        "Integrated secure REST APIs for payroll and sensitive records, protecting data integrity with robust encryption.",
+        "Implemented multilingual support and responsive UI across device types.",
+        "Reduced post-launch bug reports by 30% with structured unit and integration tests."
       ]
     }
   ],
   "projects": [
+    {
+      "name": "CSC Kuwait",
+      "cover_image": "assets/covers/csc-kuwait.svg",
+      "short_description": "Nationwide HR portal for 100,000+ Kuwaiti civil service employees.",
+      "description": "The official Civil Service Commission app for Kuwait. It is the primary mobile HR portal for government employees, with secure access to payroll and sensitive employment records, multilingual UI, and encrypted REST APIs.",
+      "features": [
+        "Payroll and employment records for 100K+ employees",
+        "Secure encrypted REST APIs",
+        "Multilingual support",
+        "Responsive UI across device types",
+        "Unit and integration testing"
+      ],
+      "technologies_used": [
+        "Flutter",
+        "Clean Architecture",
+        "REST APIs",
+        "Encryption",
+        "Localization"
+      ],
+      "links": [
+        {
+          "type": "App Store",
+          "url": "https://apps.apple.com/us/app/csc-kw/id1483907307"
+        }
+      ],
+      "media": []
+    },
+    {
+      "name": "NTRA Employees App",
+      "cover_image": "assets/covers/ntra.svg",
+      "short_description": "Internal HRMS for Egypt’s National Telecommunications Regulatory Authority.",
+      "description": "The official internal management system for the National Telecommunications Regulatory Authority (NTRA) in Egypt. Employees use it as the mobile front end for day-to-day HR operations.",
+      "features": [
+        "Internal employee HR workflows",
+        "Secure access to personnel records",
+        "Modular Flutter architecture"
+      ],
+      "technologies_used": [
+        "Flutter",
+        "Clean Architecture",
+        "REST APIs"
+      ],
+      "links": [],
+      "media": []
+    },
+    {
+      "name": "Khidmati",
+      "cover_image": "assets/covers/khidmati.svg",
+      "short_description": "HR automation for the Saudi Horse Racing Authority.",
+      "description": "Khidmati automates operational HR workflows for the Saudi Horse Racing Authority, replacing manual processing and cutting that processing time by 40%.",
+      "features": [
+        "Automated HR workflows",
+        "40% less manual processing time",
+        "Published on the App Store"
+      ],
+      "technologies_used": [
+        "Flutter",
+        "Clean Architecture",
+        "REST APIs"
+      ],
+      "links": [],
+      "media": []
+    },
+    {
+      "name": "Inclusive SA",
+      "cover_image": "assets/covers/inclusive-sa.svg",
+      "short_description": "AI-powered HR client with an NLP chatbot for employee requests.",
+      "description": "An AI-powered HR application that connects the mobile client to an NLP engine. The chatbot handles routine employee requests and raised digital engagement by 50% through clearer, faster communication.",
+      "features": [
+        "NLP chatbot for routine HR requests",
+        "70% of routine requests automated at the platform level",
+        "50% increase in employee digital engagement",
+        "Attendance, leave, and request tracking"
+      ],
+      "technologies_used": [
+        "Flutter",
+        "NLP API",
+        "Clean Architecture",
+        "State Management"
+      ],
+      "links": [
+        {
+          "type": "App Store",
+          "url": "https://apps.apple.com/app/inclusive-sa/id6754823115"
+        }
+      ],
+      "media": []
+    },
+    {
+      "name": "Trips.eg",
+      "cover_image": "assets/covers/trips-eg.svg",
+      "short_description": "Travel and booking app with secure payments and live availability.",
+      "description": "Trips.eg is a high-performance booking product for trips, day-use experiences, and travel packages. It combines real-time availability with secure payment options including Visa, Vodafone Cash, and ValU.",
+      "features": [
+        "Booking engine with real-time availability",
+        "Secure multi-method payments",
+        "Hajj, Umrah, hotels, and activity packages",
+        "Published on the App Store and Google Play"
+      ],
+      "technologies_used": [
+        "Flutter",
+        "Clean Architecture",
+        "Payment Integration",
+        "REST APIs"
+      ],
+      "links": [
+        {
+          "type": "App Store",
+          "url": "https://apps.apple.com/eg/app/trips-eg/id6752712823"
+        },
+        {
+          "type": "Google Play",
+          "url": "https://play.google.com/store/apps/details?id=impact.trips.trips"
+        }
+      ],
+      "media": []
+    },
+    {
+      "name": "Kuwaiti Restaurants Network",
+      "cover_image": "assets/covers/restaurant-app-suite.png",
+      "short_description": "One white-label food delivery codebase shipped across 5 Kuwaiti brands.",
+      "description": "A multi-tenant, white-label food delivery solution scaled across five restaurant brands in Kuwait: Sushi, Banner, Trebianco, Algedawy, and Basma. A single codebase drives a theme engine that swaps branding, colors, and layout per restaurant, with multi-gateway payments, Arabic/English ordering, and Firebase push for order tracking.",
+      "features": [
+        "Dynamic theme engine for branding, colors, and layouts",
+        "Multi-gateway secure payments",
+        "Arabic and English ordering",
+        "Firebase push notifications for live order tracking",
+        "Online ordering and delivery"
+      ],
+      "technologies_used": [
+        "Flutter",
+        "Firebase",
+        "Push Notifications",
+        "Localization",
+        "Payment Gateways"
+      ],
+      "links": [
+        {
+          "type": "Google Play - Sushi",
+          "url": "https://play.google.com/store/apps/details?id=com.majestic.sushikw"
+        },
+        {
+          "type": "App Store - Sushi",
+          "url": "https://apps.apple.com/kw/app/sushi-group/id6504819032"
+        },
+        {
+          "type": "Google Play - Banner",
+          "url": "https://play.google.com/store/apps/details?id=com.majestic.banner.android"
+        },
+        {
+          "type": "App Store - Banner",
+          "url": "https://apps.apple.com/eg/app/majestic-banner/id6448794003"
+        },
+        {
+          "type": "Google Play - Trebianco",
+          "url": "https://play.google.com/store/apps/details?id=com.majesticc.trebiancooo"
+        },
+        {
+          "type": "App Store - Trebianco",
+          "url": "https://apps.apple.com/kw/app/trebianco/id1629046249"
+        },
+        {
+          "type": "App Store - Algedawy",
+          "url": "https://apps.apple.com/eg/app/algedawy-%D8%A7%D9%84%D8%AC%D8%AF%D8%A7%D9%88%D9%8A/id6479024640"
+        },
+        {
+          "type": "Google Play - Basma",
+          "url": "https://play.google.com/store/apps/details?id=com.majesticc.basma"
+        }
+      ],
+      "media": [
+        {
+          "type": "screenshot",
+          "url": "assets/covers/restaurants/banner.png"
+        },
+        {
+          "type": "screenshot",
+          "url": "assets/covers/restaurants/basma.png"
+        },
+        {
+          "type": "screenshot",
+          "url": "assets/covers/restaurants/gedawy.png"
+        },
+        {
+          "type": "screenshot",
+          "url": "assets/covers/restaurants/sushi.jpeg"
+        },
+        {
+          "type": "screenshot",
+          "url": "assets/covers/restaurants/tawah.png"
+        },
+        {
+          "type": "screenshot",
+          "url": "assets/covers/restaurants/trebianco.png"
+        }
+      ]
+    },
+    {
+      "name": "Rick and Morty",
+      "cover_image": "assets/covers/rick-morty.svg",
+      "short_description": "Native Android app in Kotlin and Jetpack Compose with paging and Hilt.",
+      "description": "A native Android application built with Kotlin and Jetpack Compose. It uses MVVM, Coroutines and Flow for reactive data, Hilt for dependency injection, and Paging 3 for smooth lists.",
+      "features": [
+        "Jetpack Compose UI",
+        "MVVM architecture",
+        "Coroutines and Flow",
+        "Hilt dependency injection",
+        "Paging 3"
+      ],
+      "technologies_used": [
+        "Kotlin",
+        "Jetpack Compose",
+        "MVVM",
+        "Coroutines",
+        "Flow",
+        "Hilt",
+        "Paging 3",
+        "Retrofit"
+      ],
+      "links": [],
+      "media": []
+    },
     {
       "name": "SabPay",
       "cover_image": "assets/covers/sab-logo.png",
@@ -146,90 +400,9 @@
       "media": []
     },
     {
-      "name": "Restaurant Apps Suite",
-      "cover_image": "assets/covers/restaurant-app-suite.png",
-      "short_description": "A collection of restaurant e-commerce apps enabling seamless ordering and delivery.",
-      "description": "A suite of restaurant apps developed using Flutter, supporting online ordering, payment integration, and delivery tracking. Each app includes multilingual support, location-based features, and real-time order updates for enhanced user experience.",
-      "features": [
-        "Online ordering and delivery tracking",
-        "Multilingual support (Arabic/English)",
-        "Location-based services",
-        "Secure payment integration",
-        "Real-time notifications",
-        "Custom UI for restaurant branding"
-      ],
-      "technologies_used": [
-        "Flutter",
-        "Dio",
-        "Provider",
-        "Firebase",
-        "Local Notifications"
-      ],
-      "links": [
-        {
-          "type": "Google Play - Sushi",
-          "url": "https://play.google.com/store/apps/details?id=com.majestic.sushikw"
-        },
-          {
-          "type": "App Store - Sushi",
-          "url": "https://apps.apple.com/kw/app/sushi-group/id6504819032"
-        },
-         {
-          "type": "Google Play - Banner",
-          "url": "https://play.google.com/store/apps/details?id=com.majestic.banner.android"
-        },
-        {
-          "type": "App Store - Banner",
-          "url": "https://apps.apple.com/eg/app/majestic-banner/id6448794003"
-        },
-            {
-          "type": "Google Play - Trebianco",
-          "url": "https://play.google.com/store/apps/details?id=com.majesticc.trebiancooo"
-        },
-        {
-          "type": "App Store - Trebianco",
-          "url": "https://apps.apple.com/kw/app/trebianco/id1629046249"
-        },
-        {
-          "type": "App Store - Algedawy",
-          "url": "https://apps.apple.com/eg/app/algedawy-%D8%A7%D9%84%D8%AC%D8%AF%D8%A7%D9%88%D9%8A/id6479024640"
-        },
-             {
-          "type": "Google Play - Basma",
-          "url": "https://play.google.com/store/apps/details?id=com.majesticc.basma"
-        }
-      ],
-          "media": [
-        {
-          "type": "screenshot",
-          "url": "assets/covers/restaurants/banner.png"
-        },
-        {
-          "type": "screenshot",
-          "url": "assets/covers/restaurants/basma.png"
-        },
-        {
-          "type": "screenshot",
-          "url": "assets/covers/restaurants/gedawy.png"
-        },
-        {
-          "type": "screenshot",
-          "url": "assets/covers/restaurants/sushi.jpeg"
-        },
-        {
-          "type": "screenshot",
-          "url": "assets/covers/restaurants/tawah.png"
-        },
-        {
-          "type": "screenshot",
-          "url": "assets/covers/restaurants/trebianco.png"
-        }
-      ]
-    },  
-    {
       "name": "Najeh",
       "cover_image": "assets/covers/najeh.png",
-      "short_description": "A secure learning management system (LMS) for students in Kuwait schools.",
+      "short_description": "A secure learning management system for students in Kuwait schools.",
       "description": "Najeh is a comprehensive LMS platform designed for school students in Kuwait. It offers subject-based courses that users can securely purchase and watch through the app. The application ensures content protection by disabling screenshots and screen recording. It integrates a reliable payment gateway and offers a seamless educational experience through intuitive navigation and high performance.",
       "features": [
         "Secure playback (no screenshots or screen recording)",
