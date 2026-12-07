@@ -112,7 +112,7 @@
       "location": "Cairo, Egypt",
       "date_range": "Sep 2022 - May 2024",
       "description_points": [
-        "Built the CSC Kuwait app, the government HR portal used by 100,000+ civil servants.",
+        "Built the official CSC Kuwait app, the Civil Service Commission's HR portal for Kuwaiti government employees.",
         "Integrated payroll and employment-record APIs over encrypted connections.",
         "Arabic and English UI across phone and tablet sizes.",
         "Added unit and integration tests."
@@ -123,10 +123,10 @@
     {
       "name": "CSC Kuwait",
       "cover_image": "assets/covers/csc-kw-icon.jpg",
-      "short_description": "Nationwide HR portal for 100,000+ Kuwaiti civil service employees.",
+      "short_description": "Official CSC Kuwait app: the Civil Service Commission's HR portal for Kuwaiti government employees.",
       "description": "The official Civil Service Commission app for Kuwait. It is the primary mobile HR portal for government employees, with secure access to payroll and sensitive employment records, multilingual UI, and encrypted REST APIs.",
       "features": [
-        "Payroll and employment records for 100K+ employees",
+        "Payroll and employment records for government employees",
         "Secure encrypted REST APIs",
         "Multilingual support",
         "Responsive UI across device types",
